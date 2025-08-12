@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css">
+    <title>Cart Project</title>
+</head>
+
+<body>
+    <header>
+        <h1>Company Name</h1>
+        <nav>
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Help</a></li>
+            </ul>
+        </nav>
+        <div>
+            <button id="totalCart">Cart (<span id="cart-item">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- cart page -->
+    <section class="cart-page" id="cartPage">
+        <div class="page">
+            <div class="">
+                <h2>Total Amount Selected</h2>
+                <button id="cart-close">Close</button>
+                <h3>You have selected </h3>
+                <span id="total-item">0</span>
+                <h3>Total amount of selected products</h3>
+                <span id="total-amount">0</span><br>
+                <button id="cart-clear">Clear</button>
+            </div>
+        </div>
+    </section>
+    <!--  -->
+
+    <!-- buy page -->
+
+    <section class="product-page">
+        <div id="product-display">
+            <h1 id="product-name"></h1>
+            <button id="productDisp-close">Close</button><br>
+            <img src="" alt="" id="product-img">
+            <p id="product-amount"></p>
+            <button id="payment-btn1">Continue to Payment</button>
+        </div>
+    </section>
+
+    <section class="buy-page" id="buyPage">
+        <div class="page">
+            <div class="">
+                <h2>Getting your order</h2>
+                <button id="payment-close">Close</button><br>
+                <label for="">Firstname</label><br>
+                <input type="text" name="" id=""><br>
+                <label for="">Lastname</label><br>
+                <input type="text" name="" id=""><br>
+                <label for="">Address</label><br>
+                <input type="text" name="" id=""><br>
+                <label for="">State</label><br>
+                <select name="" id="">
+                    <option value="">Selete</option>
+                </select><br>
+                <label for="">ZIP Code</label><br>
+                <input type="text" name="" id="" placeholder="Ex. 123-456">
+
+                <div class="contact-info">
+                    <h2>Contact Information</h2><br>
+                    <label for="">Email Address</label><br>
+                    <input type="text" name="" id="" placeholder="Ex. abc@gmail.com"><br>
+                    <label for="">Phone Number</label><br>
+                    <input type="text" name="" id="" placeholder="Ex. +91 9876543210"><br>
+                    <button id="payment-btn2">Continue to Payment</button>
+                </div>
+
+                <div class="product-buy-page">
+                    <h3>Payment Completed</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--  -->
+
+    <h1 style="text-align: center; margin: 20px 0;">Products</h1>
+
+    <section class="product">
+        <div class="item">
+            <h2>Earbuds</h2>
+            <img src="./img/earbuds.jpg" alt="" />
+            <p>Rs.<span class="amount">1,500</span></p>
+            <div class="btn">
+                <button class="buy">Buy Now</button>
+                <button class="cart">Add To Cart</button>
+            </div>
+        </div>
+        <div class="item">
+            <h2>Headphones</h2>
+            <img src="./img/headphone.jpg" alt="" />
+            <p>Rs.<span class="amount">2,500</span></p>
+            <div class="btn">
+                <button class="buy">Buy Now</button>
+                <button class="cart">Add To Cart</button>
+            </div>
+        </div>
+        <div class="item">
+            <h2>iPhone</h2>
+            <img src="./img/iphone.webp" alt="" />
+            <p>Rs.<span class="amount">1,50,000</span></p>
+            <div class="btn">
+                <button class="buy">Buy Now</button>
+                <button class="cart">Add To Cart</button>
+            </div>
+        </div>
+        <div class="item">
+            <h2>Laptop</h2>
+            <img src="./img/laptop.jpg" alt="" />
+            <p>Rs.<span class="amount">45,000</span></p>
+            <div class="btn">
+                <button class="buy">Buy Now</button>
+                <button class="cart">Add To Cart</button>
+            </div>
+        </div>
+        <div class="item">
+            <h2>Watch</h2>
+            <img src="./img/watch.webp" alt="" />
+            <p>Rs.<span class="amount">3,000</span></p>
+            <div class="btn">
+                <button class="buy">Buy Now</button>
+                <button class="cart">Add To Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <hr />
+
+    <!-- <div style="text-align: center; margin: 20px;">
+        <h3>Total Amount: Rs.<span id="total-amount">0</span></h3>
+        <h3>Total Items in Cart: <span id="tot-cart">0</span></h3>
+    </div> -->
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

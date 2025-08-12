@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.281);
+    height: 80px;
+    padding: 0 50px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+header button {
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    color: white;
+    background-color: green;
+    border-radius: 10px;
+}
+
+/* cart-page */
+.cart-page {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #e6e6e6ee;
+    border: 1px solid #ccc;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    position: fixed;
+    /* top: 0; */
+    /* left: 200px; */
+}
+
+.cart-page h2 {
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.cart-page h3 {
+    margin: 10px 0;
+}
+
+.cart-page button:nth-child(2) {
+    display: inline-block;
+    border: none;
+    color: white;
+    background-color: red;
+    padding: 7px 10px;
+    margin-left: 20px;
+    border-radius: 4px;
+}
+
+.cart-page button:last-child {
+    border: none;
+    color: white;
+    background-color: gray;
+    padding: 8px 15px;
+    margin-top: 8px;
+    border-radius: 4px;
+}
+
+/*  */
+
+/* buy-page */
+.buy-page {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #dfdfdfee;
+    border: 1px solid #ccc;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    position: fixed;
+    /* top: 0; */
+    /* left: 200px; */
+}
+
+.buy-page h2 {
+    margin-bottom: 5px;
+}
+
+.buy-page h2:nth-child(1) {
+    display: inline-block;
+}
+
+.buy-page label {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.buy-page input {
+    border: none;
+    border-bottom: 1px solid gray;
+    width: 200px;
+    height: 25px;
+    margin: 3px 0 8px;
+    padding: 0 10px;
+}
+
+.buy-page select {
+    margin: 8px 0;
+    width: 100px;
+    height: 25px;
+    padding: 0 10px;
+    border: none;
+    border-bottom: 1px solid gray;
+}
+
+.buy-page button:nth-child(2) {
+    display: inline-block;
+    border: none;
+    color: white;
+    background-color: red;
+    padding: 7px 10px;
+    margin-left: 20px;
+    border-radius: 4px;
+}
+
+.buy-page .contact-info button {
+    border: none;
+    color: white;
+    background-color: blue;
+    padding: 10px 50px;
+    margin-top: 5px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.buy-page .contact-info h2 {
+    padding-top: 20px;
+}
+
+.buy-page .product-buy-page{
+    display: none;
+    color: green;
+    background-color: lightgreen;
+    margin: 15px 100px 0;
+    height: 50px;
+    padding-top: 12px;
+    border-radius: 8px;
+}
+
+.product-page{
+    display: none;
+    text-align: center;
+    padding: 20px;
+    background-color: #dfdfdfee;
+    border: 1px solid #ccc;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 8px;
+    position: fixed;
+    /* top: 0; */
+    /* left: 200px; */
+}
+.product-page button:nth-child(2){
+    display: inline-block;
+    border: none;
+    color: white;
+    background-color: red;
+    padding: 7px 10px;
+    margin-left: 20px;
+    border-radius: 4px;
+}
+.product-page h1{
+    display: inline-block;
+}
+.product-page img{
+    height: 200px;
+    border-radius: 12px;
+    margin: 10px 0;
+}
+.product-page p{
+    font-weight: bold;
+    font-size: 20px;
+}
+.product-page button:last-child{
+    border: none;
+    color: white;
+    background-color: blue;
+    padding: 10px 50px;
+    margin-top: 5px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.product {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.product .item {
+    border: 1px solid rgba(128, 128, 128, 0.253);
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+}
+
+.product .item img {
+    height: 220px;
+}
+
+.product .item p {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.product .item .btn button {
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: green;
+    border-radius: 5px;
+}
+
+.product .item .btn button:nth-child(2) {
+    margin-left: 10px;
+}
